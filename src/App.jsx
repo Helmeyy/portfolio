@@ -11,7 +11,7 @@ import { LanguageProvider } from "./context/LanguageContext";
 import Navbar from "./components/navbar";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import AnimatedBackground from "./components/Background";
+import AnimatedBackground from "./components/background";
 import Footer from "./components/footer";
 import AIChatWidget from "./components/AIChatWidget";
 
