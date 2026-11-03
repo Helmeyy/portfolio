@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { Routes, Route, Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { supabase } from '../supabase'
-import Projects from './dashboard/Projects'
-import Certificates from './dashboard/Certificates'
-import Comments from './dashboard/Comments'
+import Projects from './Dashboard/Projects'
+import Certificates from './Dashboard/Certificates'
+import Comments from './Dashboard/Comments'
 import { FolderGit2, Award, MessageSquare, LogOut, LayoutDashboard, Menu } from 'lucide-react'
 
 const NAV_ITEMS = [
