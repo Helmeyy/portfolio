@@ -47,7 +47,7 @@ const AnimatedBackground = () => {
 					ref={(ref) => (blobRefs.current[0] = ref)}
 					className="absolute top-0 -left-4 md:w-96 md:h-96 w-72 h-72 bg-emerald-500 rounded-full mix-blend-multiply filter blur-[128px] opacity-35 md:opacity-20"
 				/>
-				{/* Blob Cyan/Toska */}
+				{/* Blob Crun dpmyan/Toska */}
 				<div
 					ref={(ref) => (blobRefs.current[1] = ref)}
 					className="absolute top-0 -right-4 w-96 h-96 bg-cyan-500 rounded-full mix-blend-multiply filter blur-[128px] opacity-35 md:opacity-20 hidden sm:block"

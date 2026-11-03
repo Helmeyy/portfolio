@@ -32,7 +32,7 @@ export default function Dashboard() {
           </div>
           <div>
             <h2 className="font-bold text-white leading-tight">Admin Panel</h2>
-            <p className="text-xs text-gray-400">Akbar Bhekti</p>
+            <p className="text-xs text-gray-400">Helmeira Putri Addiesty</p>
           </div>
         </div>
 

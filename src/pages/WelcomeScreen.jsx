@@ -31,24 +31,24 @@ const WelcomeScreen = ({ onLoadingComplete }) => {
         >
           <div className="text-center space-y-6">
             <div className="flex justify-center gap-4">
-              <div className="p-3 bg-[#12161D] border border-teal-500/20 rounded-full text-[#2dd4bf]">
+              <div className="p-3 bg-[#12161D] border border-teal-500/20 rounded-full text-[#4682B4]">
                 <Code2 className="w-8 h-8" />
               </div>
-              <div className="p-3 bg-[#12161D] border border-teal-500/20 rounded-full text-[#2dd4bf]">
+              <div className="p-3 bg-[#12161D] border border-teal-500/20 rounded-full text-[#4682B4]">
                 <User className="w-8 h-8" />
               </div>
             </div>
 
             <h1 className="text-4xl md:text-6xl font-bold">
               <span className="text-white">Welcome To My </span>
-              <span className="text-[#2dd4bf] drop-shadow-[0_0_25px_rgba(45,212,191,0.4)]">
+              <span className="text-[#4682B4] drop-shadow-[0_0_25px_rgba(45,212,191,0.4)]">
                 Portfolio
               </span>
             </h1>
 
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#12161D] border border-white/10 text-gray-300 text-sm">
-              <Globe className="w-4 h-4 text-[#2dd4bf]" />
-              <span>Akbar Bhekti</span>
+              <Globe className="w-4 h-4 text-[#4682B4]" />
+              <span>Helmeira Putri Addiesty</span>
             </div>
           </div>
         </motion.div>
