@@ -82,8 +82,8 @@ const Home = () => {
 
               {/* Tombol Unduh CV */}
               <a
-                href="/CV_Helmeira%20Putri%20Addiesty.pdf"
-                download="CV_Helmeira_Putri_Addiesty.pdf"
+                href="/CV_Helmeira_Putri_Addiesty_final.pdf"
+                download="CV_Helmeira_Putri_Addiesty_final.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3.5 rounded-xl border border-[#4682B4] text-[#4682B4] hover:bg-[#4682B4] hover:text-white font-semibold text-sm flex items-center gap-2 transition-all hover:scale-105 shadow-lg shadow-[#4682B4]/10"
